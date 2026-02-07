@@ -1,0 +1,56 @@
+2026-02-06 09:11:35 INFO  HotelCostsTest:22 - ID-09:11:35.818431 --- Starting HotelCostsTest - HomepageDashboard --- 
+2026-02-06 09:11:54 INFO  HotelCostsTest:37 - ***** Searched for required hotel details  ****
+2026-02-06 09:11:54 INFO  HotelCostsTest:42 - ***** HotelResultsPage Started  ****
+2026-02-06 09:12:05 INFO  HotelCostsTest:86 - ***** HotelCostsTest Completed  ****
+2026-02-06 09:12:05 INFO  HotelCostsTest:12 - ***** Starting Cruise Details Test ****
+2026-02-06 09:12:37 INFO  HotelCostsTest:19 - ***** Cruise Details Test Completed ****
+2026-02-06 09:12:37 INFO  HotelCostsTest:23 - ***** Starting Cruise Results Test ****
+2026-02-06 09:12:50 INFO  HotelCostsTest:33 - ***** Selected Cruise Details ****
+2026-02-06 09:12:52 INFO  HotelCostsTest:42 - Guest capacity: 1,266
+2026-02-06 09:12:52 INFO  HotelCostsTest:43 - Renovated: 2024
+2026-02-06 09:12:52 INFO  HotelCostsTest:44 - Cruise ID: 123873
+2026-02-06 09:12:52 INFO  HotelCostsTest:51 - ***** Cruise Results Test Completed ****
+2026-02-06 09:16:30 INFO  HotelCostsTest:22 - ID-09:16:30.647122400 --- Starting HotelCostsTest - HomepageDashboard --- 
+2026-02-06 09:17:01 INFO  HotelCostsTest:37 - ***** Searched for required hotel details  ****
+2026-02-06 09:17:01 INFO  HotelCostsTest:42 - ***** HotelResultsPage Started  ****
+2026-02-06 09:17:42 INFO  HotelCostsTest:12 - ***** Starting Cruise Details Test ****
+2026-02-06 09:18:19 INFO  HotelCostsTest:22 - ID-09:18:19.463832400 --- Starting HotelCostsTest - HomepageDashboard --- 
+2026-02-06 09:18:37 INFO  HotelCostsTest:37 - ***** Searched for required hotel details  ****
+2026-02-06 09:18:37 INFO  HotelCostsTest:42 - ***** HotelResultsPage Started  ****
+2026-02-06 09:18:49 INFO  HotelCostsTest:86 - ***** HotelCostsTest Completed  ****
+2026-02-06 09:18:49 INFO  HotelCostsTest:12 - ***** Starting Cruise Details Test ****
+2026-02-06 09:19:20 INFO  HotelCostsTest:19 - ***** Cruise Details Test Completed ****
+2026-02-06 09:19:20 INFO  HotelCostsTest:23 - ***** Starting Cruise Results Test ****
+2026-02-06 09:19:33 INFO  HotelCostsTest:33 - ***** Selected Cruise Details ****
+2026-02-06 09:19:34 INFO  HotelCostsTest:42 - Guest capacity: 1,266
+2026-02-06 09:19:34 INFO  HotelCostsTest:43 - Renovated: 2024
+2026-02-06 09:19:34 INFO  HotelCostsTest:44 - Cruise ID: 123873
+2026-02-06 09:19:34 INFO  HotelCostsTest:51 - ***** Cruise Results Test Completed ****
+2026-02-06 14:39:14 INFO  HotelCostsTest:23 - ID-14:39:14.565108900 --- Starting HotelCostsTest - HomepageDashboard --- 
+2026-02-06 14:39:38 INFO  HotelCostsTest:40 - ***** Searched for required hotel details  ****
+2026-02-06 14:39:38 INFO  HotelCostsTest:45 - ***** HotelResultsPage Started  ****
+2026-02-06 14:40:19 INFO  HotelCostsTest:13 - ***** Starting Cruise Details Test ****
+2026-02-06 14:41:02 INFO  HotelCostsTest:23 - ID-14:41:02.293318500 --- Starting HotelCostsTest - HomepageDashboard --- 
+2026-02-06 14:41:21 INFO  HotelCostsTest:40 - ***** Searched for required hotel details  ****
+2026-02-06 14:41:21 INFO  HotelCostsTest:45 - ***** HotelResultsPage Started  ****
+2026-02-06 14:41:34 INFO  HotelCostsTest:94 - ***** HotelCostsTest Completed  ****
+2026-02-06 14:41:34 INFO  HotelCostsTest:13 - ***** Starting Cruise Details Test ****
+2026-02-06 14:42:06 INFO  HotelCostsTest:22 - ***** Cruise Details Test Completed ****
+2026-02-06 14:42:06 INFO  HotelCostsTest:26 - ***** Starting Cruise Results Test ****
+2026-02-06 14:42:20 INFO  HotelCostsTest:36 - ***** Selected Cruise Details ****
+2026-02-06 14:42:22 INFO  HotelCostsTest:49 - Guest capacity: 1,266
+2026-02-06 14:42:22 INFO  HotelCostsTest:50 - Renovated: 2024
+2026-02-06 14:42:22 INFO  HotelCostsTest:51 - Cruise ID: 123873
+2026-02-06 14:42:22 INFO  HotelCostsTest:58 - ***** Cruise Results Test Completed ****
+2026-02-07 10:13:27 INFO  HotelCostsTest:23 - ID-10:13:27.158298100 --- Starting HotelCostsTest - HomepageDashboard --- 
+2026-02-07 10:13:48 INFO  HotelCostsTest:40 - ***** Searched for required hotel details  ****
+2026-02-07 10:13:48 INFO  HotelCostsTest:45 - ***** HotelResultsPage Started  ****
+2026-02-07 10:14:00 INFO  HotelCostsTest:94 - ***** HotelCostsTest Completed  ****
+2026-02-07 10:14:00 INFO  HotelCostsTest:13 - ***** Starting Cruise Details Test ****
+2026-02-07 10:14:31 INFO  HotelCostsTest:22 - ***** Cruise Details Test Completed ****
+2026-02-07 10:14:31 INFO  HotelCostsTest:26 - ***** Starting Cruise Results Test ****
+2026-02-07 10:14:45 INFO  HotelCostsTest:36 - ***** Selected Cruise Details ****
+2026-02-07 10:14:48 INFO  HotelCostsTest:49 - Guest capacity: 1,266
+2026-02-07 10:14:48 INFO  HotelCostsTest:50 - Renovated: 2024
+2026-02-07 10:14:48 INFO  HotelCostsTest:51 - Cruise ID: 123873
+2026-02-07 10:14:48 INFO  HotelCostsTest:58 - ***** Cruise Results Test Completed ****
